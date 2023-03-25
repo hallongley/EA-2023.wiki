@@ -84,6 +84,21 @@ Feathr does not work well w/SPARK,
 ![image](https://user-images.githubusercontent.com/128457565/227742424-f335489b-556d-4aa3-bcb6-d07583865bcf.png)
 
 
+Manage giant graphs, promotions all ML and AI
+
+Built Feature Store, Custom Transformations
+Generate model and Features, and then shared across pipelines
+Vectorized, Primatives, Embeddings, Algorithms, 
+
+Feature Store -> Azure -> Open Source 
+Lamda architecture
+	Offline Store – Blob Stores
+	Object Store – SQL Server, Big Data, DataBricks/Redis Cache, Synapse Spark
+
+![image](https://user-images.githubusercontent.com/128457565/227742466-c2d52cb0-9dc5-4519-b0c6-a93243890d89.png)
+
+
+
 
 
 
