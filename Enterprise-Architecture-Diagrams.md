@@ -27,6 +27,7 @@ Contract Intelligence
 Contract Digitalization 
 ![image](https://user-images.githubusercontent.com/128457565/227741500-40967549-7915-4f46-9d41-4ada3b1fb4c4.png)
 
+![image](https://user-images.githubusercontent.com/128457565/227743466-0cefd77b-b0c9-48e9-8ce7-819b16619bb5.png)
 
 
 
