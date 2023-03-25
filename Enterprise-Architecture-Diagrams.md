@@ -12,11 +12,17 @@ Integrated Claims Processing
 Ontology SoT Processing
 ![image](https://user-images.githubusercontent.com/128457565/227743104-16ef9da2-fecb-47ff-87e3-45acca54fc26.png)
 
+![image](https://user-images.githubusercontent.com/128457565/227743217-b5d8feb5-cdd2-453b-9861-7a922ba5daf4.png)
+
+![image](https://user-images.githubusercontent.com/128457565/227743250-00d26a7d-8f10-4c66-8f23-377869a3f5f4.png)
+
 
 Contract Intelligence
 ![image](https://user-images.githubusercontent.com/128457565/227741359-31066240-a8b4-489e-85a3-195ecfe2417e.png)
 
 Contract Digitalization 
 ![image](https://user-images.githubusercontent.com/128457565/227741500-40967549-7915-4f46-9d41-4ada3b1fb4c4.png)
+
+
 
 
