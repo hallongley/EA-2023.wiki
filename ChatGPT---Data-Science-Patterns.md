@@ -5,3 +5,5 @@ ChatGPT - Data Science Patterns
 [Network Science with Python](https://github.com/PacktPublishing/Network-Science-with-Python-and-NetworkX-Quick-Start-Guide)
 
 [ChatGPT BARD](https://github.com/felix-zaslavskiy/large-language-model-chats)
+
+[AI for All](https://ai.uhg.com/docs/community/guilds/nlp/bard/)
