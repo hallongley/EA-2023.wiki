@@ -66,6 +66,22 @@ Co-Form Recognizer
 
 ![image](https://user-images.githubusercontent.com/128457565/227742374-720394ed-4a74-4de6-9cfe-0d2c30080643.png)
 
+Connect data to ML
+	Time Series
+		Create Model for forecasting, Data Scientist (DS)
+			Time Series sequential
+				
+PDF files
+	Form recognizer, what is in the form into individual features
+		Should certain medication be covered
+			Form extracting data and doing inference
+				Collate document intelligence
+Documents
+	Legal, Clinical, schemas need to be setup
+
+Feathr does not work well w/SPARK, 
+
+![image](https://user-images.githubusercontent.com/128457565/227742424-f335489b-556d-4aa3-bcb6-d07583865bcf.png)
 
 
 
