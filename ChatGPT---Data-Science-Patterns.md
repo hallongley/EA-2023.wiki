@@ -7,3 +7,5 @@ ChatGPT - Data Science Patterns
 [ChatGPT BARD](https://github.com/felix-zaslavskiy/large-language-model-chats)
 
 [AI for All](https://ai.uhg.com/docs/community/guilds/nlp/bard/)
+
+[GitHub Info](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
