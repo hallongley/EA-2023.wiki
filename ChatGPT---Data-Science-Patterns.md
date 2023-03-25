@@ -9,3 +9,5 @@ ChatGPT - Data Science Patterns
 [AI for All](https://ai.uhg.com/docs/community/guilds/nlp/bard/)
 
 [GitHub Info](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
+
+[Graphs and Networks in Python](https://k3no.medium.com/graphs-and-networks-in-python-1a557987e10a)
