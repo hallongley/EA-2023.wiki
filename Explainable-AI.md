@@ -98,6 +98,11 @@ Lamda architecture
 ![image](https://user-images.githubusercontent.com/128457565/227742466-c2d52cb0-9dc5-4519-b0c6-a93243890d89.png)
 
 
+Feathr and Databricks work together nicely.
+
+![image](https://user-images.githubusercontent.com/128457565/227742531-24e5df60-a830-4341-a533-267047bb02ca.png)
+
+
 
 
 
