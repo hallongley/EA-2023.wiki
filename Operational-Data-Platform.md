@@ -20,6 +20,15 @@
 
 ![image](https://user-images.githubusercontent.com/128457565/227744063-8b6c09dc-d49c-4925-bc22-c409bef255e0.png)
 
+![image](https://user-images.githubusercontent.com/128457565/227744113-f83f42ca-25de-408c-8428-8f12049e5935.png)
+
+Data platform support
+Business Agility
+Consistent Framework
+Cloud First
+Scale, Compute and Storage
+
+![image](https://user-images.githubusercontent.com/128457565/227744174-642e5aaa-730a-4074-8802-789e5e7c7de7.png)
 
 
 
