@@ -9,6 +9,10 @@ Integrated Claims Processing
 
 ![image](https://user-images.githubusercontent.com/128457565/227741113-1dc8b04c-2983-4195-b93d-d314db7eca2c.png)
 
+Ontology SoT Processing
+![image](https://user-images.githubusercontent.com/128457565/227743104-16ef9da2-fecb-47ff-87e3-45acca54fc26.png)
+
+
 Contract Intelligence
 ![image](https://user-images.githubusercontent.com/128457565/227741359-31066240-a8b4-489e-85a3-195ecfe2417e.png)
 
