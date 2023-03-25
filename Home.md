@@ -1,3 +1,5 @@
-Welcome to the EA-2023 wiki!
+Welcome to the Enterprise Architecture -2023 wiki!
+
+
 
 
