@@ -40,4 +40,5 @@ Scale, Compute and Storage
 
 ![image](https://user-images.githubusercontent.com/128457565/227744442-8b5cc303-667e-4d09-8a1e-108a3afcad82.png)
 
+![image](https://user-images.githubusercontent.com/128457565/227744598-e1f9bdb9-9323-41cc-ad9d-f3aa22cd73bf.png)
 
