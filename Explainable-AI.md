@@ -102,6 +102,72 @@ Feathr and Databricks work together nicely.
 
 ![image](https://user-images.githubusercontent.com/128457565/227742531-24e5df60-a830-4341-a533-267047bb02ca.png)
 
+Josh, Sunny DataBricks heavy for SPARK
+
+Governance via Perview
+
+Feature Exploration, TerraForm
+
+Setup JAR files deploy into SPARK Cluster -> Perview and look for Redis Cache and Blobs
+
+Notebooks (ML, 
+
+Open Source – Azure ML for Managed Services
+
+Extract the Features and put in readable streams, 
+Offline Store
+Notebook in Feature Registry
+YAML file for Feature Store, 
+
+![image](https://user-images.githubusercontent.com/128457565/227742586-84a191b5-6ff6-4167-909e-348c7213f220.png)
+
+![image](https://user-images.githubusercontent.com/128457565/227742604-bccaf233-9fb8-430e-8fbe-3b2e0a668198.png)
+
+Configurations
+Materialize the Features for interactive inferences
+
+![image](https://user-images.githubusercontent.com/128457565/227742657-6e3e46bb-8f69-4b7a-95b7-6d2aa1e0864b.png)
+
+![image](https://user-images.githubusercontent.com/128457565/227742745-9d68b685-ed7a-4f00-9a73-840bb09ed05d.png)
+
+![image](https://user-images.githubusercontent.com/128457565/227742835-db76d448-b463-47e0-8b26-0811d042954b.png)
+
+![image](https://user-images.githubusercontent.com/128457565/227742847-8a3483b7-476c-402a-b34c-48dda62f118d.png)
+
+![image](https://user-images.githubusercontent.com/128457565/227742853-a5e12e31-b28d-4297-aee3-44d6f4468d90.png)
+
+
+Does the Model have Bias
+Fairness Algorithm
+Reduce accuracy to reach Fairness, wrapper over the model to Smooth out the Bias
+
+Explainability, Statistics for Biased
+	Model can be Explainable
+		BlackBox, GreyBox, GlassBox		
+AutoML 
+
+GlassBox
+	Healthcare Providers
+		Data preparation to model generation
+			Explainable AI
+				Synapse, SPARK
+EBM – suitable for ML 
+
+Explainable Boost Machine (EBM)
+Fairness in models
+
+
+![image](https://user-images.githubusercontent.com/128457565/227742881-6a02e9fa-10c4-4cf7-83c8-12857e48ec1f.png)
+
+
+
+
+
+
+
+
+
+
 
 
 
