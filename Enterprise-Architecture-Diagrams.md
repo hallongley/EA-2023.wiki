@@ -6,6 +6,8 @@ Enterprise Architecture Context Diagrams and Patterns:
 Integrated Claims Processing
 ![image](https://user-images.githubusercontent.com/128457565/227743419-f91b560f-a101-4a36-b88b-08801ad6e02a.png)
 
+![image](https://user-images.githubusercontent.com/128457565/228877256-794faa5e-809c-410b-817d-f0d15400d33b.png)
+
 
 ![image](https://user-images.githubusercontent.com/128457565/227740804-8c798388-adf8-4dbd-a368-7b6ea21f6305.png)
 
