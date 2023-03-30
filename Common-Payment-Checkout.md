@@ -8,4 +8,4 @@ Common Payment Checkout
 
 ![image](https://user-images.githubusercontent.com/128457565/228881766-4c40029e-3d31-4c3d-8cd1-784e97838103.png)
 
-![image](https://user-images.githubusercontent.com/128457565/228882518-41b9cdec-36ec-4b8e-9c1b-b3c06a050521.png)
+![image](https://user-images.githubusercontent.com/128457565/228882992-58c6271c-4077-41c4-935f-acf8e15b1f8a.png)
