@@ -33,5 +33,6 @@ Contract Digitalization
 
 ![image](https://user-images.githubusercontent.com/128457565/227743466-0cefd77b-b0c9-48e9-8ce7-819b16619bb5.png)
 
+![image](https://user-images.githubusercontent.com/128457565/228878610-45f3e60d-ea4e-4c04-b60e-850642214267.png)
 
 
