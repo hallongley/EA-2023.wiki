@@ -35,6 +35,7 @@ Contract Digitalization
 
 ![image](https://user-images.githubusercontent.com/128457565/228878610-45f3e60d-ea4e-4c04-b60e-850642214267.png)
 
+Consumer Profile - Golden Record 
 ![image](https://user-images.githubusercontent.com/128457565/228886052-5efb4b5f-6a00-4020-ba3b-b0a112916adf.png)
 
 
