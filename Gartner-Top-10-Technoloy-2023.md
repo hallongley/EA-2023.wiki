@@ -33,3 +33,7 @@ Optimize:
 
 ![image](https://user-images.githubusercontent.com/128457565/232350309-30d3d68b-36f5-48c7-886d-c71471d647b5.png)
 
+
+Scale:
+
+![image](https://user-images.githubusercontent.com/128457565/232350451-e92c217f-f716-4b3d-9e34-31118c8c2c53.png)
