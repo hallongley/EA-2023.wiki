@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/128457565/232322631-08ed02f7-2260-433d-a344-3286ab898b0c.png)
+
 ChatGPT and Data Science Patterns:
 
 https://github.com/nichtdax/awesome-totally-open-chatgpt
