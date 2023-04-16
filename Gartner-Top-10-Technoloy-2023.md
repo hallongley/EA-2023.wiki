@@ -9,3 +9,4 @@ Technology Trends Relate to a Range of Enterprise Strategies
 
 ![image](https://user-images.githubusercontent.com/128457565/232349488-00d2e051-4b71-4026-a839-83b5c7c91773.png)
 
+![image](https://user-images.githubusercontent.com/128457565/232349532-1db9f89b-9e79-4a79-9221-5280db9e8ff7.png)
