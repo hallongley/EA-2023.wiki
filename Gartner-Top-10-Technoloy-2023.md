@@ -14,3 +14,6 @@ Technology Trends Relate to a Range of Enterprise Strategies
 Optimize:
 
 ![image](https://user-images.githubusercontent.com/128457565/232349612-669bae82-a0dc-4ee0-b871-71b1dc19e8e4.png)
+
+![image](https://user-images.githubusercontent.com/128457565/232349682-f70fbbfc-825a-4f58-9213-32c13ca7b18a.png)
+
