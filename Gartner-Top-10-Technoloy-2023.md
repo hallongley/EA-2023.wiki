@@ -5,4 +5,7 @@
 
 ![image](https://user-images.githubusercontent.com/128457565/232349426-85fe3d2b-c1e3-4289-a2c3-8feb9f81f970.png)
 
+Technology Trends Relate to a Range of Enterprise Strategies
+
+![image](https://user-images.githubusercontent.com/128457565/232349488-00d2e051-4b71-4026-a839-83b5c7c91773.png)
 
