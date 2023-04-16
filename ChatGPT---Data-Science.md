@@ -13,3 +13,4 @@ https://openai.com/product/gpt-4
 
 Organizational Use Cases:
 
+![image](https://user-images.githubusercontent.com/128457565/232321582-355a1b4d-fe74-4875-810a-70a75e1e9265.png)
