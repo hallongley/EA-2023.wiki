@@ -15,6 +15,20 @@ Organizational Use Cases:
 
 ![image](https://user-images.githubusercontent.com/128457565/232321582-355a1b4d-fe74-4875-810a-70a75e1e9265.png)
 
+GPT use cases for predictive analytics include:
+
+* Forecast inventory
+* Manage equipment maintenance
+* Predict customer demand or behavior
+* Develop credit risk models
+* Set product or service prices
+* Oversee resources
+
+15 AI and GPT Benefits, Strategies, and Best Practices for IT Technology Leaders
+
+https://www.coxblue.com/15-ai-and-gpt-benefits-strategies-and-best-practices-for-it-technology-leaders/#:~:text=GPT%20use%20cases%20for%20predictive%20analytics%20include%3A%201,Set%20product%20or%20service%20prices%206%20Oversee%20resources
+
+
 Labor Market Research:
 
 Abstract
