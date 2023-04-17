@@ -91,3 +91,6 @@ Sustainable Technology
 
 ![image](https://user-images.githubusercontent.com/128457565/232352039-2a148b46-5903-449e-bbb8-d576263fbad1.png)
 
+
+https://emtemp.gcom.cloud/ngw/globalassets/en/publications/documents/2023-gartner-top-strategic-technology-trends-ebook.pdf
+
