@@ -22,3 +22,6 @@ Data Science Benefits - End to End Lifecycle Management
 
 ![image](https://user-images.githubusercontent.com/128457565/233397189-ab949dd4-62ec-4fd2-a92c-aec3022540ca.png)
 
+
+![image](https://user-images.githubusercontent.com/128457565/233398167-9331c328-9ec6-413e-aa23-c8c104f2a513.png)
+
