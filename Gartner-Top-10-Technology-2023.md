@@ -100,7 +100,5 @@ Bring the Business Focus
 ![image](https://user-images.githubusercontent.com/128457565/233424707-c3340506-75bb-4b17-8f30-d432b2f5c51a.png)
 
 
-![image](https://user-images.githubusercontent.com/128457565/233425238-e05161cd-16db-44fd-9070-5b947607970e.png)
-
-
+![image](https://user-images.githubusercontent.com/128457565/233425709-92337af3-f7e4-4d74-92de-f526ac3602ab.png)
 
