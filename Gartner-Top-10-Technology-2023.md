@@ -94,11 +94,13 @@ Sustainable Technology
 
 https://emtemp.gcom.cloud/ngw/globalassets/en/publications/documents/2023-gartner-top-strategic-technology-trends-ebook.pdf
 
+
 Bring the Business Focus
 
 ![image](https://user-images.githubusercontent.com/128457565/233424707-c3340506-75bb-4b17-8f30-d432b2f5c51a.png)
 
 
+![image](https://user-images.githubusercontent.com/128457565/233425238-e05161cd-16db-44fd-9070-5b947607970e.png)
 
 
 
