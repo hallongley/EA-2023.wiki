@@ -6,6 +6,10 @@ ChatGPT and Data Science Patterns:
 ![image](https://user-images.githubusercontent.com/128457565/234170313-f7ba29d7-e5de-4ac8-b611-7871a63debad.png)
 
 
+![image](https://user-images.githubusercontent.com/128457565/234170500-5ce12ff7-2508-49a5-8e82-cbae623fc5ca.png)
+
+
+
 https://github.com/nichtdax/awesome-totally-open-chatgpt
 
 https://github.com/PacktPublishing/Network-Science-with-Python-and-NetworkX-Quick-Start-Guide
