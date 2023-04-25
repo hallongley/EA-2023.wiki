@@ -1,3 +1,8 @@
 CI/CD
 
 ![image](https://user-images.githubusercontent.com/128457565/234168347-af30165b-b79c-4c90-8f50-1001761eb2f3.png)
+
+https://www.youtube.com/watch?v=42UP1fxi2SY
+
+![image](https://user-images.githubusercontent.com/128457565/234168596-5eabab81-44b0-4970-b9a9-0a591b4f0a54.png)
+
