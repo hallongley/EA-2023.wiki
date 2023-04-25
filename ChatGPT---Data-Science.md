@@ -9,6 +9,11 @@ ChatGPT and Data Science Patterns:
 ![image](https://user-images.githubusercontent.com/128457565/234170500-5ce12ff7-2508-49a5-8e82-cbae623fc5ca.png)
 
 
+![image](https://user-images.githubusercontent.com/128457565/234170700-64843484-a51a-4f36-bf92-31741951ff4b.png)
+
+
+![image](https://user-images.githubusercontent.com/128457565/234170789-ead5f56f-b4e7-443b-8cf0-754dafe6ad2c.png)
+
 
 https://github.com/nichtdax/awesome-totally-open-chatgpt
 
