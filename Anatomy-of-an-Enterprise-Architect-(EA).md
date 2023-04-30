@@ -35,5 +35,9 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235357646-f4b93bf2-0a91-4e0a-9085-d51765256a2f.png)
 
 
-7) 
+7) Simulate and Evaluate Business Processes
 
+![image](https://user-images.githubusercontent.com/128457565/235357831-1da5fb08-bcba-4ca8-a3c0-6a90b2a60144.png)
+
+
+8) 
