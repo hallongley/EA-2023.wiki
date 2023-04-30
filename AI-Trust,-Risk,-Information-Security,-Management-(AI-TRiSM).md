@@ -54,6 +54,22 @@ Current AI Trajectory in 2023
 ## Big Tech Owns and Controls the Large Language Models (LLM) Content
 
 
+![image](https://user-images.githubusercontent.com/128457565/235362658-458015bd-ee2b-4cc3-bef3-837dca5e0823.png)
+
+
+![image](https://user-images.githubusercontent.com/128457565/235362503-131197d6-681e-41b4-bc74-ba3ffb049734.png)
+
+
+![image](https://user-images.githubusercontent.com/128457565/235362522-672dcb35-bfa6-41d1-9094-56029bc5a3c7.png)
+
+
+![image](https://user-images.githubusercontent.com/128457565/235362384-bd0c76bd-8026-4a93-bed6-119dbee79bec.png)
+
+
+![image](https://user-images.githubusercontent.com/128457565/235362303-86f0cecf-9136-4797-b7b7-e6f4ca394b8b.png)
+
+
+
 
  
 
