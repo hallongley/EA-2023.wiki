@@ -78,3 +78,10 @@ Anatomy of an Enterprise Architect (EA)
 15) Profile and Understand Development Code
 
 ![image](https://user-images.githubusercontent.com/128457565/235358898-a49f5e5f-4f69-4816-a1db-23ebdcea67b0.png)
+
+
+16) Create and Manage Program Deployment Lifecycles and Roadmaps
+
+![image](https://user-images.githubusercontent.com/128457565/235359021-691c592b-041b-4579-8162-510eb075aba7.png)
+
+
