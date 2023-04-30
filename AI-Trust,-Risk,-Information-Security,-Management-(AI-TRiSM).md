@@ -72,5 +72,15 @@ Current AI Trajectory in 2023
 ## How Organizations Can Navigate AI Intrepid LLMs
 
 
+https://www.youtube.com/watch?v=xoVJKj8lcNQ
+
+![image](https://user-images.githubusercontent.com/128457565/235362880-08ff9472-cbae-4872-b664-062fa593235e.png)
+
+
+
+
+
+
+
 
 
