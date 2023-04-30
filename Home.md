@@ -12,3 +12,4 @@ Reference the EA Wiki Pages for foundational Enterprise Architecture best practi
 
 ![image](https://user-images.githubusercontent.com/128457565/235355969-d6a050db-bef5-489d-8843-118e03f7b042.png)
 
+
