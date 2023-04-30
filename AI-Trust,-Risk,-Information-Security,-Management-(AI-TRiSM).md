@@ -33,7 +33,7 @@ https://www.youtube.com/watch?v=UMGTKftCZvc
 
 Current AI Trajectory 2023 
 
-![image](https://user-images.githubusercontent.com/128457565/235360624-75b12967-b415-47b5-abb6-877ce3a55952.png)
+![image](https://user-images.githubusercontent.com/128457565/235360718-f75e6e8a-500a-4db7-a84a-597dc7f437e8.png)
 
 
 
