@@ -55,4 +55,7 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235358298-cfd96880-a3a4-4580-8b51-012cef9d8105.png)
 
 
-11) 
+11) Discover Gaps and Traceability
+
+![image](https://user-images.githubusercontent.com/128457565/235358410-b5077401-6ffc-45fb-a028-6b169218a13d.png)
+
