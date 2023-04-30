@@ -73,3 +73,8 @@ Anatomy of an Enterprise Architect (EA)
 14) Visual Execution Analysis
 
 ![image](https://user-images.githubusercontent.com/128457565/235358814-050ffec7-5b79-4ff3-b001-758051e6c495.png)
+
+
+15) Profile and Understand Development Code
+
+![image](https://user-images.githubusercontent.com/128457565/235358898-a49f5e5f-4f69-4816-a1db-23ebdcea67b0.png)
