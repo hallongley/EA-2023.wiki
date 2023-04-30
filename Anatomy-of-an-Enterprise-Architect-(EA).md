@@ -45,12 +45,14 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235358052-c7ffb91a-0006-4040-93af-abd483dd750d.png)
 
 
-9) Prototype Designs for Mobile, Web, and Console Applications
+9) Prototype Designs for Mobile, Web and Console Applications
 
 ![image](https://user-images.githubusercontent.com/128457565/235358158-d57a64b3-9a0c-4309-a976-62e4bada4e49.png)
 
 
-10) 
+10) Manage Projects Using Kanban Diagrams and Agile Tools
+
+![image](https://user-images.githubusercontent.com/128457565/235358298-cfd96880-a3a4-4580-8b51-012cef9d8105.png)
 
 
-
+11) 
