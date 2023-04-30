@@ -1,5 +1,5 @@
 
-AI TRiSM
+**AI TRiSM**
 
 https://www.youtube.com/watch?v=UMGTKftCZvc
 
@@ -9,12 +9,12 @@ https://www.youtube.com/watch?v=UMGTKftCZvc
 ![image](https://user-images.githubusercontent.com/128457565/233393710-5c87fae0-9454-4185-9489-1170075a7e32.png)
 
 
-Model Ops
+**Model Ops**
 
 ![image](https://user-images.githubusercontent.com/128457565/233394111-6ee72bfa-5ce2-406d-a712-2bbf0720f6f3.png)
 
 
-Data Science Benefits - End to End Lifecycle Management
+**Data Science Benefits - End to End Lifecycle Management**
 
 ![image](https://user-images.githubusercontent.com/128457565/233395537-2341b937-0163-4bce-a97a-9305e0294f83.png)
 
@@ -26,4 +26,12 @@ Data Science Benefits - End to End Lifecycle Management
 
 
 ![image](https://user-images.githubusercontent.com/128457565/233398167-9331c328-9ec6-413e-aa23-c8c104f2a513.png)
+
+
+**Future AI Trends - Optimism and Caution**
+
+
+
+
+
 
