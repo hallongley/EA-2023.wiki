@@ -36,8 +36,8 @@ Current AI Trajectory 2023
 ![image](https://user-images.githubusercontent.com/128457565/235360718-f75e6e8a-500a-4db7-a84a-597dc7f437e8.png)
 
 
+**Organizations Need to Evaluate the Appropriate AI Use Cases for Their Business**
 
-
-
+![image](https://user-images.githubusercontent.com/128457565/235360998-6c2088ab-736c-4ffa-96fb-7c8e73cf4764.png)
 
 
