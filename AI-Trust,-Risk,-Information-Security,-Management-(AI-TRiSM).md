@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=UMGTKftCZvc
 ![image](https://user-images.githubusercontent.com/128457565/233398167-9331c328-9ec6-413e-aa23-c8c104f2a513.png)
 
 
-**Future AI Trends - Optimism and Caution**
+## **Future AI Trends - Optimism and Caution**
 
 
 Current AI Trajectory in 2023 
