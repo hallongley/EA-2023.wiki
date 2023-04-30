@@ -59,3 +59,10 @@ Anatomy of an Enterprise Architect (EA)
 
 ![image](https://user-images.githubusercontent.com/128457565/235358410-b5077401-6ffc-45fb-a028-6b169218a13d.png)
 
+
+12) Create New Logical and Physical Data Models
+
+![image](https://user-images.githubusercontent.com/128457565/235358564-bd8f0320-13cb-431f-9a7b-1226fb44990e.png)
+
+
+13) 
