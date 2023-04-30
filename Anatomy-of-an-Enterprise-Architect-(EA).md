@@ -65,4 +65,6 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235358564-bd8f0320-13cb-431f-9a7b-1226fb44990e.png)
 
 
-13) 
+13) Code Generation, Reverse Engineering and Scripting
+
+![image](https://user-images.githubusercontent.com/128457565/235358715-f91ae834-e7ee-4278-8d3e-1632c99c74fb.png)
