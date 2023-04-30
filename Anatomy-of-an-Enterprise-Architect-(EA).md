@@ -25,4 +25,10 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235357403-da7d5b78-a7f0-43cd-a410-d89f60f715ce.png)
 
 
-5) 
+5) Model How User Interact with Digital Assets
+
+![image](https://user-images.githubusercontent.com/128457565/235357526-cd64126b-5b1c-49f8-9842-a9c1a5af0616.png)
+
+
+6) 
+
