@@ -6,3 +6,11 @@ Anatomy of an Enterprise Architect (EA)
 1) Share a Unified Corporate Strategy
 
 ![image](https://user-images.githubusercontent.com/128457565/235356845-504ebeca-ae99-4b65-a094-de5d77d1477e.png)
+
+
+2) Record ideas
+
+![image](https://user-images.githubusercontent.com/128457565/235356964-5134ec49-6081-43ef-872d-a2b79d9c1e6d.png)
+
+
+3) 
