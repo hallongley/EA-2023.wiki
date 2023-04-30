@@ -13,4 +13,6 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235356964-5134ec49-6081-43ef-872d-a2b79d9c1e6d.png)
 
 
-3) 
+3) Design Requirements, Allocate Resources, Manage Traceability
+
+![image](https://user-images.githubusercontent.com/128457565/235357198-8936fbf6-0406-44ca-8a74-1f530990e7d1.png)
