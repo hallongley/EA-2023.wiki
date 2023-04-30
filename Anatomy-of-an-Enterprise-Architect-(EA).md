@@ -8,11 +8,21 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235356845-504ebeca-ae99-4b65-a094-de5d77d1477e.png)
 
 
+
 2) Record ideas, Manage Workflows, Collaborate w/ Business, Product, Development Teams
 
 ![image](https://user-images.githubusercontent.com/128457565/235356964-5134ec49-6081-43ef-872d-a2b79d9c1e6d.png)
 
 
+
 3) Design Requirements, Allocate Resources, Manage Traceability
 
 ![image](https://user-images.githubusercontent.com/128457565/235357198-8936fbf6-0406-44ca-8a74-1f530990e7d1.png)
+
+
+4) Manage Software Specifications Using Diagrams or Text
+
+![image](https://user-images.githubusercontent.com/128457565/235357403-da7d5b78-a7f0-43cd-a410-d89f60f715ce.png)
+
+
+5) 
