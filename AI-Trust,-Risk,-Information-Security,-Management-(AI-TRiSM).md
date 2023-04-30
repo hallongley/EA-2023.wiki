@@ -46,7 +46,7 @@ Current AI Trajectory in 2023
 ![image](https://user-images.githubusercontent.com/128457565/235360998-6c2088ab-736c-4ffa-96fb-7c8e73cf4764.png)
 
 
-**Healthcare Clinical Use Cases - Augmented Reality and Meta Verse - Beneficial AI Outcome**
+**Healthcare Clinical Use Cases - Augmented Reality and Meta Verse - _Beneficial AI Outcome_**
 
 ![image](https://user-images.githubusercontent.com/128457565/235361488-3d544ec9-f733-47e0-8a56-1ed8c72c431a.png)
 
