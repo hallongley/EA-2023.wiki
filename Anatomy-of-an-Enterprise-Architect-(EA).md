@@ -40,4 +40,6 @@ Anatomy of an Enterprise Architect (EA)
 ![image](https://user-images.githubusercontent.com/128457565/235357831-1da5fb08-bcba-4ca8-a3c0-6a90b2a60144.png)
 
 
-8) 
+8) Model Business Organizations Using ArchiMate and Other Tools
+
+![image](https://user-images.githubusercontent.com/128457565/235358052-c7ffb91a-0006-4040-93af-abd483dd750d.png)
