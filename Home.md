@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/128457565/235355801-d04757fe-4f4e-4d83-a8ce-5b9139cb40cc.png)
 
 
-### Reference the EA Wiki Pages for foundational Enterprise Architecture best practices, principles and patterns: 
+### Reference the EA Wiki Pages for foundational Enterprise Architecture Best Practices, Principles and Patterns: 
 
 ![image](https://user-images.githubusercontent.com/128457565/235355969-d6a050db-bef5-489d-8843-118e03f7b042.png)
 
