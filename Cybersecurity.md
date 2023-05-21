@@ -26,6 +26,13 @@ https://www.youtube.com/watch?v=N8xEgSe5RwE
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/2f9906fb-8d2d-451d-9d95-5f8c47c6dc31)
 
 
+### Ransomware Threats
+
+https://www.youtube.com/watch?v=eizn9TC68E8
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/f3a4d412-48b5-4ca6-9736-bd16570de823)
+
+
 
 ### Cybersecurity Careers
 
