@@ -22,6 +22,13 @@ YAML2 -> Service Definitions -> type: Cluster IP Management -> Type: Load Balanc
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/2fff147c-caf3-4390-b31e-d59770103fe8)
 
 
+### Kubernetes Operators
+
+https://www.youtube.com/watch?v=i9V4oCa5f9I
+
+
+
+
 
 
 
