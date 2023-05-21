@@ -19,4 +19,15 @@ https://www.youtube.com/watch?v=OHkWXFheSKM
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/9f2b74d1-4f5a-41d9-aa6c-7ca938e43516)
 
 
+### Cybersecurity Careers
+
+https://www.youtube.com/watch?v=4CuXNs6SboU
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/c2628f2f-5903-4d31-9e71-cccfc597bffd)
+
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/04ae23f3-57b5-49aa-951f-0d81d2918e29)
+
+
+
 
