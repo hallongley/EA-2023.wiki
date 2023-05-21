@@ -77,6 +77,11 @@ https://www.youtube.com/watch?v=xoVJKj8lcNQ
 ![image](https://user-images.githubusercontent.com/128457565/235362880-08ff9472-cbae-4872-b664-062fa593235e.png)
 
 
+## AI Risks and Mitigations
+
+https://www.youtube.com/watch?v=r4kButlDLUc
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/9fa12ee1-7fc3-43f2-a371-5be723342461)
 
 
 
