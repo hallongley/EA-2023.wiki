@@ -34,3 +34,7 @@
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/044f9f08-f51d-40c7-9aaf-22373188c429)
 
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/4958a476-edab-4670-b3a0-b3fc0a88d82c)
+
+### Cost Differences
