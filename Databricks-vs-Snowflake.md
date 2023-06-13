@@ -83,4 +83,9 @@ https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/4e99a5ca-d172-492d-a1af-98110b2e2662)
 
+### Data Marketplace
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/195fec97-6c81-4090-855a-20b8097712b0)
+
+
 
