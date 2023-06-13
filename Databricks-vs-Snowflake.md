@@ -104,3 +104,5 @@ https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 
 
 https://snowflake.hub.hushly.com/data-lake-stream/cloud-data-lakes-for-dummies
+
+
