@@ -21,3 +21,5 @@
 
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/027b8692-8511-4ced-a2ef-5de34b066747)
+
+### Databricks uses Delta Lake for a Lake House Look and Feel
