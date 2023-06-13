@@ -1,6 +1,6 @@
 ## Databricks vs Snowflake 
 
-
+https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/4dd68d43-6b7d-409a-9ebe-ada032ffa78b)
 
@@ -16,6 +16,12 @@
 
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/7d930f9d-2745-413c-b423-f12b0d2f76f4)
+
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/ce724ee4-7b18-4426-9152-0954b1d73197)
+
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/cf76a195-61e9-4aae-8b7c-105bc7a0e36e)
 
 
 ### Data Storage Differences
