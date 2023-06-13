@@ -1,8 +1,11 @@
 ## Databricks vs Snowflake 
 
-https://www.youtube.com/watch?v=VLtq0eeHc14&t=188s
+
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/4dd68d43-6b7d-409a-9ebe-ada032ffa78b)
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/e5a75ebb-21e2-450b-9fe2-5b96cc63a182)
+
 
 ### Databricks built on Spark
 
