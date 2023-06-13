@@ -71,6 +71,12 @@ https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/9fbc4868-ccb6-4ae0-aa04-db8209b4df92)
 
 
+### Snowflake Deep Dive
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/9a80e280-7b7f-4ec4-9e11-9a2dc214c6b2)
+
+
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/75f074f8-6423-4d10-a45e-0297bba5243c)
+
 
 
