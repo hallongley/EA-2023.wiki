@@ -51,6 +51,7 @@ https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 
 
 
+
 ### Scaling 
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/cdd08890-db06-4d4c-9399-77c1eb2466fd)
