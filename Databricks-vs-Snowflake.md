@@ -120,3 +120,12 @@ https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 https://snowflake.hub.hushly.com/data-lake-stream/cloud-data-lakes-for-dummies
 
 
+### Hybrid data integration simplified with Azure Data Factory
+
+![image](https://github.com/hallongley/EA-2023/assets/128457565/2829ab1a-d744-4efa-bd19-6f3c8af60199)
+
+
+
+
+
+
