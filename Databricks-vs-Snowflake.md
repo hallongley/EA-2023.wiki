@@ -47,6 +47,10 @@ https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 
 ### Databricks uses Delta Lake for a Lake House Look and Feel
 
+![image](https://github.com/hallongley/EA-2023/assets/128457565/f9453660-a017-48db-9c5e-e83f3704cd5c)
+
+
+
 ### Scaling 
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/cdd08890-db06-4d4c-9399-77c1eb2466fd)
