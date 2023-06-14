@@ -4,6 +4,9 @@ https://www.youtube.com/watch?v=VLtq0eeHc14&t=283s
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/4dd68d43-6b7d-409a-9ebe-ada032ffa78b)
 
+
+### Evolution of two-tiered data architecture
+
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/ffdb1bfa-4118-4dcc-9227-a4a4559d0b7f)
 
 
