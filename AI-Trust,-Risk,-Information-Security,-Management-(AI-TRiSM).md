@@ -83,7 +83,9 @@ https://www.youtube.com/watch?v=r4kButlDLUc
 
 ![image](https://github.com/hallongley/EA-2023/assets/128457565/9fa12ee1-7fc3-43f2-a371-5be723342461)
 
+## AI in easy steps
 
+https://www.youtube.com/watch?v=2IK3DFHRFfw
 
 
 
